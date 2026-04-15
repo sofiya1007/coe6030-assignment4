@@ -1,8 +1,29 @@
-# Assignment 4 — Selenium IDE (CalculatorSoup Basic Calculator)
+# COE 6030 — Assignment 4 — Selenium IDE (CalculatorSoup Basic Calculator)
 
-This folder contains a Selenium IDE project and related submission artifacts for testing:
+**Repository:** `coe6030-assignment4`  
+**Course:** COE 6030  
+**Remote (example):** `git@github.com:sofiya1007/coe6030-assignment4.git`
+
+This repository contains a Selenium IDE project and related submission artifacts for testing:
 
 **https://www.calculatorsoup.com/calculators/math/basic.php**
+
+---
+
+## Git workflow (this repo)
+
+After [cloning](https://github.com/sofiya1007/coe6030-assignment4) (or working in a local copy of `coe6030-assignment4`):
+
+```bash
+cd coe6030-assignment4
+git checkout feature/assignment4-selenium-ide   # or: git switch -c feature/assignment4-selenium-ide
+# make changes, then:
+git add -A
+git commit -m "Describe your change"
+git push --set-upstream origin feature/assignment4-selenium-ide
+```
+
+**Pushing as the wrong GitHub user:** your `origin` URL uses **`sofiya1007`**. The account that authenticates over SSH (`ssh -T git@github.com`) must be the one with push access to that repo. If GitHub reports another username, use the SSH key registered on **sofiya1007**’s account, or fix HTTPS credentials / PAT for that account. See the troubleshooting notes in your course materials or GitHub’s docs on [multiple accounts](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences).
 
 ---
 
