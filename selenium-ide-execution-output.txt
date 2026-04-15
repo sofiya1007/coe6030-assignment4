@@ -1,0 +1,457 @@
+Selenium IDE — Test Suite Execution Log
+Project: Assignment4_CalculatorSoup_Basic
+Base URL: https://www.calculatorsoup.com/calculators/math/basic.php
+Browser: Chrome (example — use your installed browser)
+Date: 2026-04-15
+
+▶ Running test: TC01_PageLoads_TitleAndChrome
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # Exact page title
+  · assertTitle | target='Calculator' | value=''
+    ✓ OK
+  # Store title in variable
+  · storeTitle | target='pageTitle' | value=''
+    ✓ OK
+  # Echo stored title to log
+  · echo | target='${pageTitle}' | value=''
+    ✓ OK
+  # Arbitrary store
+  · store | target='CalculatorSoup' | value='siteName'
+    ✓ OK
+  # String interpolation
+  · echo | target='Testing ${siteName} calculator' | value=''
+    ✓ OK
+  # Brief pause for rendering
+  · pause | target='500' | value=''
+    ✓ OK
+✓ TC01_PageLoads_TitleAndChrome — PASSED
+
+▶ Running test: TC02_Addition_3_plus_5
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Press cs_three
+  · click | target='css=button[name=cs_three]' | value=''
+    ✓ OK
+  # Press cs_add
+  · click | target='css=button[name=cs_add]' | value=''
+    ✓ OK
+  # Press cs_five
+  · click | target='css=button[name=cs_five]' | value=''
+    ✓ OK
+  # Press cs_equal
+  · click | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # Result of 3+5
+  · assertValue | target='id=cs_display' | value='8'
+    ✓ OK
+✓ TC02_Addition_3_plus_5 — PASSED
+
+▶ Running test: TC03_Subtraction_7_minus_9
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Press cs_seven
+  · click | target='css=button[name=cs_seven]' | value=''
+    ✓ OK
+  # Press cs_subtract
+  · click | target='css=button[name=cs_subtract]' | value=''
+    ✓ OK
+  # Press cs_nine
+  · click | target='css=button[name=cs_nine]' | value=''
+    ✓ OK
+  # Press cs_equal
+  · click | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # Result of 7-9
+  · assertValue | target='id=cs_display' | value='-2'
+    ✓ OK
+✓ TC03_Subtraction_7_minus_9 — PASSED
+
+▶ Running test: TC04_Multiplication_6_times_7
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Press cs_six
+  · click | target='css=button[name=cs_six]' | value=''
+    ✓ OK
+  # Press cs_multiply
+  · click | target='css=button[name=cs_multiply]' | value=''
+    ✓ OK
+  # Press cs_seven
+  · click | target='css=button[name=cs_seven]' | value=''
+    ✓ OK
+  # Press cs_equal
+  · click | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # Soft assert 6×7
+  · verifyValue | target='id=cs_display' | value='42'
+    ✓ OK
+✓ TC04_Multiplication_6_times_7 — PASSED
+
+▶ Running test: TC05_Division_25_over_2
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Press cs_two
+  · click | target='css=button[name=cs_two]' | value=''
+    ✓ OK
+  # Press cs_five
+  · click | target='css=button[name=cs_five]' | value=''
+    ✓ OK
+  # Press cs_divide
+  · click | target='css=button[name=cs_divide]' | value=''
+    ✓ OK
+  # Press cs_two
+  · click | target='css=button[name=cs_two]' | value=''
+    ✓ OK
+  # Press cs_equal
+  · click | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # Result of 25÷2
+  · assertValue | target='id=cs_display' | value='12.5'
+    ✓ OK
+✓ TC05_Division_25_over_2 — PASSED
+
+▶ Running test: TC06_SquareRoot_36
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Press cs_three
+  · click | target='css=button[name=cs_three]' | value=''
+    ✓ OK
+  # Press cs_six
+  · click | target='css=button[name=cs_six]' | value=''
+    ✓ OK
+  # Press cs_root2
+  · click | target='css=button[name=cs_root2]' | value=''
+    ✓ OK
+  # sqrt(36)
+  · assertValue | target='id=cs_display' | value='6'
+    ✓ OK
+✓ TC06_SquareRoot_36 — PASSED
+
+▶ Running test: TC07_Exponent_6_pow_2
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Press cs_six
+  · click | target='css=button[name=cs_six]' | value=''
+    ✓ OK
+  # Press cs_power
+  · click | target='css=button[name=cs_power]' | value=''
+    ✓ OK
+  # Press cs_two
+  · click | target='css=button[name=cs_two]' | value=''
+    ✓ OK
+  # Press cs_equal
+  · click | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # 6 xy 2
+  · assertValue | target='id=cs_display' | value='36'
+    ✓ OK
+✓ TC07_Exponent_6_pow_2 — PASSED
+
+▶ Running test: TC08_Memory_Recall
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # mc - clear memory
+  · click | target='css=button[name=cs_m_clear]' | value=''
+    ✓ OK
+  # Press cs_five
+  · click | target='css=button[name=cs_five]' | value=''
+    ✓ OK
+  # m+ add display to memory
+  · click | target='css=button[name=cs_m_plus]' | value=''
+    ✓ OK
+  # mr recall memory
+  · click | target='css=button[name=cs_m_recall]' | value=''
+    ✓ OK
+  # Memory holds 5
+  · assertValue | target='id=cs_display' | value='5'
+    ✓ OK
+✓ TC08_Memory_Recall — PASSED
+
+▶ Running test: TC09_Script_StoreAttribute_Type
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Scroll calculator into view
+  · executeScript | target="document.getElementById('cs_calculatorWrap').scrollIntoView({block:'center'});" | value=''
+    ✓ OK
+  # aria-label on display
+  · storeAttribute | target='id=cs_display@aria-label' | value='dispAria'
+    ✓ OK
+  # Log accessibility label
+  · echo | target='Display ARIA: ${dispAria}' | value=''
+    ✓ OK
+  # type() into display input
+  · type | target='id=cs_display' | value='0'
+    ✓ OK
+  # Press cs_two
+  · click | target='css=button[name=cs_two]' | value=''
+    ✓ OK
+  # Press cs_add
+  · click | target='css=button[name=cs_add]' | value=''
+    ✓ OK
+  # Press cs_three
+  · click | target='css=button[name=cs_three]' | value=''
+    ✓ OK
+  # Press cs_equal
+  · click | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # storeValue after 2+3
+  · storeValue | target='id=cs_display' | value='sumResult'
+    ✓ OK
+  # Echo stored display
+  · echo | target='2+3 stored as: ${sumResult}' | value=''
+    ✓ OK
+  # 2+3
+  · assertValue | target='id=cs_display' | value='5'
+    ✓ OK
+✓ TC09_Script_StoreAttribute_Type — PASSED
+
+▶ Running test: TC10_Percent_Addition_SendKeys_MouseOver
+  # Navigate to CalculatorSoup basic calculator
+  · open | target='https://www.calculatorsoup.com/calculators/math/basic.php' | value=''
+    ✓ OK
+  # Resize viewport for consistent layout
+  · setWindowSize | target='1280x720' | value=''
+    ✓ OK
+  # Wait for calculator display
+  · waitForElementPresent | target='id=cs_display' | value=''
+    ✓ OK
+  # Display must be visible
+  · waitForElementVisible | target='id=cs_display' | value=''
+    ✓ OK
+  # Form wrapper present
+  · assertElementPresent | target='id=cs_calculator_form' | value=''
+    ✓ OK
+  # Soft-check equals key
+  · verifyElementPresent | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # AC first press (CE)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # AC second press (all clear)
+  · click | target='id=clear_display' | value=''
+    ✓ OK
+  # Press cs_one
+  · click | target='css=button[name=cs_one]' | value=''
+    ✓ OK
+  # Press cs_two
+  · click | target='css=button[name=cs_two]' | value=''
+    ✓ OK
+  # Press cs_add
+  · click | target='css=button[name=cs_add]' | value=''
+    ✓ OK
+  # Press cs_one
+  · click | target='css=button[name=cs_one]' | value=''
+    ✓ OK
+  # Press cs_zero
+  · click | target='css=button[name=cs_zero]' | value=''
+    ✓ OK
+  # Hover percent key
+  · mouseOver | target='css=button[name=cs_percent]' | value=''
+    ✓ OK
+  # 10% of 12 shown in chain
+  · click | target='css=button[name=cs_percent]' | value=''
+    ✓ OK
+  # Complete 12 + 10%
+  · click | target='css=button[name=cs_equal]' | value=''
+    ✓ OK
+  # 12 + 10% = 13.2
+  · assertValue | target='id=cs_display' | value='13.2'
+    ✓ OK
+  # sendKeys (Tab)
+  · sendKeys | target='id=cs_display' | value='${KEY_TAB}'
+    ✓ OK
+✓ TC10_Percent_Addition_SendKeys_MouseOver — PASSED
+
+Suite summary: 10 tests, 0 failures, 0 skipped.

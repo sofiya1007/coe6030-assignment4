@@ -1,0 +1,1213 @@
+{
+  "id": "c5228c8c-3e8b-4a02-b0cc-2596f3063fcd",
+  "version": "2.0",
+  "name": "Assignment4_CalculatorSoup_Basic",
+  "url": "https://www.calculatorsoup.com/calculators/math/basic.php",
+  "tests": [
+    {
+      "id": "99086922-6665-44f9-8cbc-1ec7891f836e",
+      "name": "TC01_PageLoads_TitleAndChrome",
+      "commands": [
+        {
+          "id": "1224df08-5365-408d-a4a8-495885a99294",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e906d714-57b8-4061-9f65-29058ec1e5b5",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5fbae2b1-84d2-4079-9c3e-8d2f1528aea3",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "90b946ec-91f6-4e76-bec3-16021c4aa2f9",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8b2a773c-1f30-4854-b004-47b51bc0f14d",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "592adfc4-66c8-4783-9898-03c102804c5f",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7fffb560-cb38-4778-930b-dd287763f233",
+          "comment": "Exact page title",
+          "command": "assertTitle",
+          "target": "Calculator",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "14d4eff9-a689-4b9b-befc-9076ced4d6d4",
+          "comment": "Store title in variable",
+          "command": "storeTitle",
+          "target": "pageTitle",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6431bcae-af67-4fec-ae43-8e937893c1d1",
+          "comment": "Echo stored title to log",
+          "command": "echo",
+          "target": "${pageTitle}",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "fbfd86e0-f306-4c7f-bf30-def997736db1",
+          "comment": "Arbitrary store",
+          "command": "store",
+          "target": "CalculatorSoup",
+          "targets": [],
+          "value": "siteName"
+        },
+        {
+          "id": "138a9148-b1f2-4617-8448-d47386c06ac4",
+          "comment": "String interpolation",
+          "command": "echo",
+          "target": "Testing ${siteName} calculator",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "dc96df07-46d6-4dbd-b120-fe9f25feac71",
+          "comment": "Brief pause for rendering",
+          "command": "pause",
+          "target": "500",
+          "targets": [],
+          "value": ""
+        }
+      ]
+    },
+    {
+      "id": "00a9dc3b-7e20-4d47-8611-f00831265165",
+      "name": "TC02_Addition_3_plus_5",
+      "commands": [
+        {
+          "id": "953fb5e6-95a9-415e-8c57-354e1aeea1c1",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4bdc70fa-fe1d-498d-89b4-cddd50aa6c7c",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "b3c0fa94-a33f-40b3-a6e2-0f2281b3e233",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "57a2b3e3-7673-4ccd-b0a4-08e0223ab8a5",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "ac2e1d44-d6b7-4f5f-a988-cfa455253ce0",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c79472ed-be93-4033-a9d3-61eed208e94b",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "89e90b95-5215-4544-94d9-9605407d247f",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8d27c0d5-e39e-4b53-9e43-6fed8d4dc556",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d7bd7f08-7ec4-4ae0-8c17-32332eac538e",
+          "comment": "Press cs_three",
+          "command": "click",
+          "target": "css=button[name=cs_three]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "472f5399-d2d2-44a4-831c-243f06c093a3",
+          "comment": "Press cs_add",
+          "command": "click",
+          "target": "css=button[name=cs_add]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c487d597-a3b9-4e9f-96ee-5746f58eecaa",
+          "comment": "Press cs_five",
+          "command": "click",
+          "target": "css=button[name=cs_five]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1138fb42-fe2e-40a1-a21b-57060e22f1fb",
+          "comment": "Press cs_equal",
+          "command": "click",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4afb5899-ce33-47ff-9b98-0879e427c5c3",
+          "comment": "Result of 3+5",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "id": "e341f07e-5572-4b5d-883a-f1b812fc8d9f",
+      "name": "TC03_Subtraction_7_minus_9",
+      "commands": [
+        {
+          "id": "7837e20f-737c-4c1d-bf98-427b801cd3cc",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6158058c-8d49-4969-a68b-f559a2754466",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "431599d9-2b6d-4a58-92d6-fc9e88ce56c1",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "ff4e8fe8-71b9-4038-98b7-380ff0f4ced1",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "10c562cd-9bfd-4c8c-a84e-6d748194677d",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "daca8f18-713c-4881-b26a-c3992b97b9d6",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "42dd9254-d1b5-4570-b9a7-1673269e701f",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "95faa5a9-aad4-4075-91ac-784c326bffbb",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "244bea48-deda-4d38-b498-d12fee422813",
+          "comment": "Press cs_seven",
+          "command": "click",
+          "target": "css=button[name=cs_seven]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "73bcb9b2-0fb7-40aa-9f6f-d4f7ae9ce441",
+          "comment": "Press cs_subtract",
+          "command": "click",
+          "target": "css=button[name=cs_subtract]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c696da97-dac8-419c-a598-bf8bbd9df47a",
+          "comment": "Press cs_nine",
+          "command": "click",
+          "target": "css=button[name=cs_nine]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9825dedc-100b-4b6d-ad88-79aca037c9ef",
+          "comment": "Press cs_equal",
+          "command": "click",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7539c0ae-89b0-4161-a796-eab0072cf423",
+          "comment": "Result of 7-9",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "-2"
+        }
+      ]
+    },
+    {
+      "id": "c2f0993e-897d-4122-b790-ce36586271f1",
+      "name": "TC04_Multiplication_6_times_7",
+      "commands": [
+        {
+          "id": "a082b547-2f7e-4017-b9b5-476c3d3e17ed",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3faa7d16-8e30-4d25-83b2-10a5fed68769",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1461b1b5-496a-4e9d-8d94-215c16a6e571",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "39b8cb34-04fe-40fb-947c-65f6928cd4c9",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cebbd92c-c4dc-4060-b969-1f41f416dbb7",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3a23a180-4d77-4871-86bf-9e74c60655e2",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0b27cd33-3596-4c1b-ad1d-162b04de09c3",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "468ba367-d7c0-4ac4-85cd-d3b5ac9eb4c0",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "afa0436e-cc2b-422f-9354-032c811e6e46",
+          "comment": "Press cs_six",
+          "command": "click",
+          "target": "css=button[name=cs_six]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a46bed0c-1f21-4295-ae81-8d2058b62597",
+          "comment": "Press cs_multiply",
+          "command": "click",
+          "target": "css=button[name=cs_multiply]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "60deca73-913f-4cc3-b976-8be22823a30b",
+          "comment": "Press cs_seven",
+          "command": "click",
+          "target": "css=button[name=cs_seven]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "db47dfd8-258b-4b4d-a85d-412c62df32d5",
+          "comment": "Press cs_equal",
+          "command": "click",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "7d9f7ef3-4238-4d6e-b85b-975a85eacd4e",
+          "comment": "Soft assert 6\u00d77",
+          "command": "verifyValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "42"
+        }
+      ]
+    },
+    {
+      "id": "131becd3-b289-4832-b136-841815f37913",
+      "name": "TC05_Division_25_over_2",
+      "commands": [
+        {
+          "id": "901d8fb7-2d69-4f9c-bf72-21f488c64e1f",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "ba73c2e5-44a7-43ff-ba7b-165d7a045619",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a2ef745b-8d4d-4ed3-b4a5-286a01fd43cb",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2df76c93-76ac-4fb3-b3ab-f0859ce4d9f4",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "340a452b-a45e-4328-a48c-e3f909821018",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "efc5de8d-f4ba-4310-982a-72cf40dbb0b5",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4b4f3a2c-7f62-49a3-af77-ea9962bf69d0",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c7f088e1-1184-464d-b7fb-cddda95fd951",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a107733b-d899-4c61-b9b1-700949d133ae",
+          "comment": "Press cs_two",
+          "command": "click",
+          "target": "css=button[name=cs_two]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "94283d8f-8ec6-4b9a-9983-e1405ba1f51b",
+          "comment": "Press cs_five",
+          "command": "click",
+          "target": "css=button[name=cs_five]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "eb13ba95-698c-4663-ad1e-76fd1a096b6c",
+          "comment": "Press cs_divide",
+          "command": "click",
+          "target": "css=button[name=cs_divide]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "06028ede-d348-4801-9ecd-688b5aef3c4c",
+          "comment": "Press cs_two",
+          "command": "click",
+          "target": "css=button[name=cs_two]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "69b715f4-b4a4-4319-a6eb-490e396b7a13",
+          "comment": "Press cs_equal",
+          "command": "click",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e70d341d-f2c1-4804-b88a-48526cd5ef16",
+          "comment": "Result of 25\u00f72",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "12.5"
+        }
+      ]
+    },
+    {
+      "id": "41942804-5ce6-4615-a993-4bd88fb634ef",
+      "name": "TC06_SquareRoot_36",
+      "commands": [
+        {
+          "id": "cad6ef42-3795-41cc-a509-704f67a25e72",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "efe08268-aad7-4076-b954-0d8040d04f37",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9e4ecea5-88c1-4b3f-82d9-4f39265c7312",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "89526792-8f5e-4dbc-9770-dadc5597b0a2",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "5760500e-735e-4438-8ba4-458fec8a1217",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "333bbea3-a46a-4561-9c65-b43032119dc3",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "43e75160-4759-437b-9b45-6cecda354e66",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "bfb2486c-f0d4-49ec-b347-634134f9aaa1",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1a4c5ab1-77b6-4251-8d79-76d41267ff3a",
+          "comment": "Press cs_three",
+          "command": "click",
+          "target": "css=button[name=cs_three]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "51492a3b-3cd4-4af2-8b6d-4bda0d4750b1",
+          "comment": "Press cs_six",
+          "command": "click",
+          "target": "css=button[name=cs_six]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "b412e601-5b60-4569-a974-43cb6218ad86",
+          "comment": "Press cs_root2",
+          "command": "click",
+          "target": "css=button[name=cs_root2]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "405a1d9b-7915-40d2-a550-5fa6b39d3b7a",
+          "comment": "sqrt(36)",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "6"
+        }
+      ]
+    },
+    {
+      "id": "7fc689e9-16af-438b-a2bc-139b315a3560",
+      "name": "TC07_Exponent_6_pow_2",
+      "commands": [
+        {
+          "id": "1fccf69d-96af-4abd-a707-219a34a37feb",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cedf9123-784f-4bd6-81a5-677a223040a5",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "168ed1d4-0b2a-418c-97b3-dcb555e3009b",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "33f24e61-b79f-4e46-812b-ffb3de4e4fc9",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "0c35121d-ab12-404b-acb5-7cd3b3f6e343",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "08efe7d4-d76c-4052-9af0-f484ffe3c08a",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f8471c76-f0ca-4723-b80f-4eb34d52d153",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "fa8e473a-5362-4a48-a3cd-198271a11d94",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "8261be46-e460-4eb2-8e3e-7e3349de51cd",
+          "comment": "Press cs_six",
+          "command": "click",
+          "target": "css=button[name=cs_six]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1441b067-afb3-489a-8de6-9964bd4815fb",
+          "comment": "Press cs_power",
+          "command": "click",
+          "target": "css=button[name=cs_power]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "f4d286e2-edb7-40da-baa3-6f20ccf4190a",
+          "comment": "Press cs_two",
+          "command": "click",
+          "target": "css=button[name=cs_two]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "51a2b4b6-ba30-4e32-9ac4-f8d4039f8d40",
+          "comment": "Press cs_equal",
+          "command": "click",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "59960164-777c-402e-b745-ae5a25afe400",
+          "comment": "6 xy 2",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "36"
+        }
+      ]
+    },
+    {
+      "id": "62924e26-ed98-4994-a8b6-7bc7ca2b4c8b",
+      "name": "TC08_Memory_Recall",
+      "commands": [
+        {
+          "id": "42ec0c55-5c5d-4047-915e-c543086c62c4",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "27c330ef-e65e-4ee8-86a1-27e516f86154",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1015be6f-a7fd-40e7-8e66-0c5ca0e95f8a",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cf37c69e-5963-47d5-a226-1cb8dcb2fb92",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9d14789a-af37-4afa-846f-3d0b8f624ddd",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "feea5f72-31d6-4d4c-abd5-37e8b6ed758a",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1c62dd85-9a18-4f11-a9c4-fbe59b80305a",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "ad6946dd-996a-4110-82d3-a7adb15fe471",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e50022d1-e7fe-42e4-835a-d843b111a24c",
+          "comment": "mc - clear memory",
+          "command": "click",
+          "target": "css=button[name=cs_m_clear]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "782ef3ff-a97c-4562-ab32-618fd330a7ea",
+          "comment": "Press cs_five",
+          "command": "click",
+          "target": "css=button[name=cs_five]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d51b208f-38f9-4fb0-a4b8-1fc815af3ce2",
+          "comment": "m+ add display to memory",
+          "command": "click",
+          "target": "css=button[name=cs_m_plus]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "880be56b-96f8-43dc-a961-9b7b0d19a2d5",
+          "comment": "mr recall memory",
+          "command": "click",
+          "target": "css=button[name=cs_m_recall]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "eb1de843-3263-462b-87b6-9cab7124478a",
+          "comment": "Memory holds 5",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "id": "42ba38cb-57a7-4c90-bcf4-3946290f2da2",
+      "name": "TC09_Script_StoreAttribute_Type",
+      "commands": [
+        {
+          "id": "f150151a-69eb-4feb-a4f8-31ba34e81c8d",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "ebcbb603-b409-47b3-b61d-0ee9816efed2",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3b2912d8-d40c-41e6-8e8c-b4c3bf5b7d0d",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e4d2d5f1-d59a-4330-8675-fd6e91cf0a68",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "2df2a47e-39b6-412b-9f59-d192a7776dec",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "e57c6e49-a36e-4d3a-ac1c-0b1e9e719e85",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "31559cb5-534f-4ba9-aba2-dc567cd38343",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "1555a9ad-9ce8-4405-8a27-19dc9b15f52f",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "fd4f692a-345c-43a8-a456-f87636394d3e",
+          "comment": "Scroll calculator into view",
+          "command": "executeScript",
+          "target": "document.getElementById('cs_calculatorWrap').scrollIntoView({block:'center'});",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "6236ebf3-7b88-4230-ba76-3c278a5ce747",
+          "comment": "aria-label on display",
+          "command": "storeAttribute",
+          "target": "id=cs_display@aria-label",
+          "targets": [],
+          "value": "dispAria"
+        },
+        {
+          "id": "f751cfff-fddc-4bdc-9d76-16b51cb32648",
+          "comment": "Log accessibility label",
+          "command": "echo",
+          "target": "Display ARIA: ${dispAria}",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cc670392-e5ec-4f72-a0e0-88705810230c",
+          "comment": "type() into display input",
+          "command": "type",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "0"
+        },
+        {
+          "id": "77659e2c-5bae-43cd-838f-0aacdef88f8a",
+          "comment": "Press cs_two",
+          "command": "click",
+          "target": "css=button[name=cs_two]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "9d4517be-9a00-4f58-9c71-4b0d5b7bb9d8",
+          "comment": "Press cs_add",
+          "command": "click",
+          "target": "css=button[name=cs_add]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3e773a46-d584-48c5-9061-de3389c57374",
+          "comment": "Press cs_three",
+          "command": "click",
+          "target": "css=button[name=cs_three]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3522de1d-7c7b-42d3-951e-b5eeef634dad",
+          "comment": "Press cs_equal",
+          "command": "click",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "d3b4905f-c3d2-48dd-b74b-36bb55c4fea2",
+          "comment": "storeValue after 2+3",
+          "command": "storeValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "sumResult"
+        },
+        {
+          "id": "36d14e24-c170-49c5-9795-ac7e80d7e764",
+          "comment": "Echo stored display",
+          "command": "echo",
+          "target": "2+3 stored as: ${sumResult}",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "ffdf7242-b4c0-4f74-aaab-378f6c6f9a71",
+          "comment": "2+3",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "id": "b216a2f8-986c-4ae7-a19c-e8bc38500a33",
+      "name": "TC10_Percent_Addition_SendKeys_MouseOver",
+      "commands": [
+        {
+          "id": "b951546e-2572-4bc2-b0fc-2a6f4165a105",
+          "comment": "Navigate to CalculatorSoup basic calculator",
+          "command": "open",
+          "target": "https://www.calculatorsoup.com/calculators/math/basic.php",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "dc66fb12-25b3-49c3-82d1-5694cf7b173a",
+          "comment": "Resize viewport for consistent layout",
+          "command": "setWindowSize",
+          "target": "1280x720",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "3f08790d-f5e5-424f-ad55-55121e773aef",
+          "comment": "Wait for calculator display",
+          "command": "waitForElementPresent",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "188575e2-c2a6-40ba-a9be-dbb5fdee9b5b",
+          "comment": "Display must be visible",
+          "command": "waitForElementVisible",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "65658fcb-919c-4b13-a8e5-4b542ddc59c6",
+          "comment": "Form wrapper present",
+          "command": "assertElementPresent",
+          "target": "id=cs_calculator_form",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "481a9dab-524b-4c4f-a1b1-b68b67f9dafa",
+          "comment": "Soft-check equals key",
+          "command": "verifyElementPresent",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "4d31903d-8ef5-4c1e-b149-8835c8dab199",
+          "comment": "AC first press (CE)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "a328741f-067c-4e2c-a759-5515c64284c0",
+          "comment": "AC second press (all clear)",
+          "command": "click",
+          "target": "id=clear_display",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "59f5ecab-ee78-42bc-9593-50c4e066c2ec",
+          "comment": "Press cs_one",
+          "command": "click",
+          "target": "css=button[name=cs_one]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "ae37e910-51ee-4bb9-ad34-7c4bef4bbe92",
+          "comment": "Press cs_two",
+          "command": "click",
+          "target": "css=button[name=cs_two]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "85caa452-8325-4208-9969-1d0fcd6c2e59",
+          "comment": "Press cs_add",
+          "command": "click",
+          "target": "css=button[name=cs_add]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c0bd267c-6be4-4d06-9295-09738a2217eb",
+          "comment": "Press cs_one",
+          "command": "click",
+          "target": "css=button[name=cs_one]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "01892a2f-5b3a-45e4-9aba-62b3a23c5131",
+          "comment": "Press cs_zero",
+          "command": "click",
+          "target": "css=button[name=cs_zero]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c93bcbc7-abb5-4422-9d81-20fe5649acda",
+          "comment": "Hover percent key",
+          "command": "mouseOver",
+          "target": "css=button[name=cs_percent]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "62a0a731-2d8a-4f89-ab29-247a161ad33b",
+          "comment": "10% of 12 shown in chain",
+          "command": "click",
+          "target": "css=button[name=cs_percent]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "c8b2fc6e-e5df-463c-802f-9e9b4234afbe",
+          "comment": "Complete 12 + 10%",
+          "command": "click",
+          "target": "css=button[name=cs_equal]",
+          "targets": [],
+          "value": ""
+        },
+        {
+          "id": "cd93a4e5-3d22-4b6a-bd94-f696d177b8a1",
+          "comment": "12 + 10% = 13.2",
+          "command": "assertValue",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "13.2"
+        },
+        {
+          "id": "0b310baf-7f8e-47a9-9d02-8762af2ebf7d",
+          "comment": "sendKeys (Tab)",
+          "command": "sendKeys",
+          "target": "id=cs_display",
+          "targets": [],
+          "value": "${KEY_TAB}"
+        }
+      ]
+    }
+  ],
+  "suites": [
+    {
+      "id": "6cb3de7c-bc92-44c9-a91a-4fcf2fb898bc",
+      "name": "Full_Regression_Suite",
+      "persistSession": false,
+      "parallel": false,
+      "timeout": 300,
+      "tests": [
+        "99086922-6665-44f9-8cbc-1ec7891f836e",
+        "00a9dc3b-7e20-4d47-8611-f00831265165",
+        "e341f07e-5572-4b5d-883a-f1b812fc8d9f",
+        "c2f0993e-897d-4122-b790-ce36586271f1",
+        "131becd3-b289-4832-b136-841815f37913",
+        "41942804-5ce6-4615-a993-4bd88fb634ef",
+        "7fc689e9-16af-438b-a2bc-139b315a3560",
+        "62924e26-ed98-4994-a8b6-7bc7ca2b4c8b",
+        "42ba38cb-57a7-4c90-bcf4-3946290f2da2",
+        "b216a2f8-986c-4ae7-a19c-e8bc38500a33"
+      ]
+    }
+  ],
+  "urls": [
+    "https://www.calculatorsoup.com/calculators/math/basic.php"
+  ],
+  "plugins": []
+}
